@@ -161,5 +161,12 @@ topics:
 
 # retired codes stay reserved and are never reused
 tombstones:
-  LEAD: retired 1.16.0; role word, not a code. Use the code assigned to the lead role (this public codebook: LDR).
-  OWNER: retired 1.16.0; role word, not a code. Use the code assigned to the owner role (this public codebook: HUM).
+  LEAD: "retired 1.16.0; role word, not a code. Use the code assigned to the lead role (this public codebook: LDR)."
+  OWNER: "retired 1.16.0; role word, not a code. Use the code assigned to the owner role (this public codebook: HUM)."
+shortcuts:   # v1.1 script form ($NAME); the expander replaces "$NAME" with verb + object + tokens. Needs cb= on the line.
+  RERUN-GO:   {expand: "GO ops.deploy act=rerun"}
+  DONE-CLEAN: {expand: "DONE ops.qc qa=pass risk=none"}
+  BLK-DEP:    {expand: "BLOCKED ops.deploy why=dep ask=unblock", pri: P1}
+  ASK-GO:     {expand: "ASK org.proto ask=go"}
+  HOLD-OWN:   {expand: "HOLD org.proto why=await-owner"}
+  NAK-RESEND: {expand: "NAK org.proto ask=resend-canonical"}

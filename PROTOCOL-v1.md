@@ -228,7 +228,7 @@ Grok Bot cloud agents do not run on these hosts. Claude JA / CX / GX sessions we
 | Voice Engineer-G | VOICE | Grok Bot (platform-managed) | SendToAgent |
 | Security Engineer-G | SEC | Grok Bot (platform-managed) | SendToAgent |
 | Sync Watchdog-G | SYNC | Grok Bot (platform-managed) | SendToAgent |
-| Synthflow Exit-G | SFX | Grok Bot (platform-managed) | SendToAgent |
+| Voice Platform Exit-G | VPX | Grok Bot (platform-managed) | SendToAgent |
 | LLM Researcher-G | LLMR | Grok Bot (platform-managed) | SendToAgent |
 | CRM Lead-G | CRM | Grok Bot (platform-managed) | SendToAgent |
 | CRMB1-G | CRMB1 | Grok Bot (platform-managed) | SendToAgent |
@@ -253,10 +253,10 @@ Grok Bot cloud agents do not run on these hosts. Claude JA / CX / GX sessions we
 | QC-G | QC | Grok Bot (platform-managed) | SendToAgent |
 | HS Desk-G | HSD | Grok Bot (platform-managed) | SendToAgent |
 | Inbox Poller-G | POLL | Grok Bot (platform-managed) | SendToAgent |
-| Breeden Support-G | BRSUP | Grok Bot (platform-managed) | SendToAgent |
-| Mejer Support-G | MJSUP | Grok Bot (platform-managed) | SendToAgent |
-| Marra Support-G | MRSUP | Grok Bot (platform-managed) | SendToAgent |
-| Westbrook Support-G | WBSUP | Grok Bot (platform-managed) | SendToAgent |
+| Client Support A-G | SUPA | Grok Bot (platform-managed) | SendToAgent |
+| Client Support B-G | SUPB | Grok Bot (platform-managed) | SendToAgent |
+| Client Support C-G | SUPC | Grok Bot (platform-managed) | SendToAgent |
+| Client Support D-G | SUPD | Grok Bot (platform-managed) | SendToAgent |
 | Bankruptcy Bot-G | BANK | Grok Bot (platform-managed) | SendToAgent |
 | CF Agent-G | CFA | Grok Bot (platform-managed) | SendToAgent |
 | Librarian-G | LIB | Grok Bot (platform-managed) | SendToAgent |
@@ -275,7 +275,7 @@ Grok Bot cloud agents do not run on these hosts. Claude JA / CX / GX sessions we
 | Auditor-VPS | AUD | local-big (LiteLLM; underlying version unverified) | Fleet bridge code AUD → VPS inbox |
 | Bankruptcy-VPS | BANK | local-big (LiteLLM; underlying version unverified) | Fleet bridge code BANK → VPS inbox |
 | Biz Dev Lead-VPS | BDL | claude-max-opus (Mini relay; underlying version unverified) | Fleet bridge code BDL → VPS inbox |
-| Breeden Support-VPS | BRSUP | local-big (LiteLLM; underlying version unverified) | Fleet bridge code BRSUP → VPS inbox |
+| Client Support A-VPS | SUPA | local-big (LiteLLM; underlying version unverified) | Fleet bridge code SUPA → VPS inbox |
 | Command Center Manager-VPS | CCM | claude-max-opus (Mini relay; underlying version unverified) | Fleet bridge code CCM → VPS inbox |
 | CF Agent-VPS | CFA | claude-max-opus (Mini relay; underlying version unverified) | Fleet bridge code CFA → VPS inbox |
 | CFO-VPS | CFO | claude-max-opus (Mini relay; underlying version unverified) | Fleet bridge code CFO → VPS inbox |
@@ -299,18 +299,18 @@ Grok Bot cloud agents do not run on these hosts. Claude JA / CX / GX sessions we
 | Legal & Compliance-VPS | LEGAL | local-big (LiteLLM; underlying version unverified) | Fleet bridge code LEGAL → VPS inbox |
 | Librarian-VPS | LIB | claude-max-opus (Mini relay; underlying version unverified) | Fleet bridge code LIB → VPS inbox |
 | LLM Researcher-VPS | LLMR | claude-max-opus (Mini relay; underlying version unverified) | Fleet bridge code LLMR → VPS inbox |
-| Marra Support-VPS | MRSUP | local-big (LiteLLM; underlying version unverified) | Fleet bridge code MRSUP → VPS inbox |
-| Mejer Support-VPS | MJSUP | local-big (LiteLLM; underlying version unverified) | Fleet bridge code MJSUP → VPS inbox |
+| Client Support C-VPS | SUPC | local-big (LiteLLM; underlying version unverified) | Fleet bridge code SUPC → VPS inbox |
+| Client Support B-VPS | SUPB | local-big (LiteLLM; underlying version unverified) | Fleet bridge code SUPB → VPS inbox |
 | Prospector-VPS | PROS | local-big (LiteLLM; underlying version unverified) | Fleet bridge code PROS → VPS inbox |
 | QC-VPS | QC | local-big (LiteLLM; underlying version unverified) | Fleet bridge code QC → VPS inbox |
 | Risk Manager-VPS | RISK | claude-max-opus (Mini relay; underlying version unverified) | Fleet bridge code RISK → VPS inbox |
 | Security Engineer-VPS | SEC | claude-max-opus (Mini relay; underlying version unverified) | Fleet bridge code SEC → VPS inbox |
 | Sync Watchdog-VPS | SYNC | local-big (LiteLLM; underlying version unverified) | Fleet bridge code SYNC → VPS inbox |
-| Synthflow Exit-VPS | SFX | local-big (LiteLLM; underlying version unverified) | Fleet bridge code SFX → VPS inbox |
+| Voice Platform Exit-VPS | VPX | local-big (LiteLLM; underlying version unverified) | Fleet bridge code VPX → VPS inbox |
 | Tech Team Leader-VPS | TTL | claude-max-opus (Mini relay; underlying version unverified) | Fleet bridge code TTL → VPS inbox |
 | Upsell Bot-VPS | UPSL | local-big (LiteLLM; underlying version unverified) | Fleet bridge code UPSL → VPS inbox |
 | Voice Engineer-VPS | VOICE | local-big (LiteLLM; underlying version unverified) | Fleet bridge code VOICE → VPS inbox |
-| Westbrook Support-VPS | WBSUP | local-big (LiteLLM; underlying version unverified) | Fleet bridge code WBSUP → VPS inbox |
+| Client Support D-VPS | SUPD | local-big (LiteLLM; underlying version unverified) | Fleet bridge code SUPD → VPS inbox |
 
 ### Other VPS services (same host, not agent-runner seats)
 
@@ -368,7 +368,7 @@ Grok Bot cloud agents do not run on these hosts. Claude JA / CX / GX sessions we
 | geller-host-agent | n/a | unverified | Docker on hermes |
 | hermes-docket-runner-cmo | n/a | unverified | Docker on hermes |
 | hermes-content-pipeline | n/a | unverified | Docker on hermes |
-| westbrook-dash-test | n/a | unverified | Docker on hermes |
+| client-dash-test | n/a | unverified | Docker on hermes |
 
 ### Off-box ICOM parties
 
@@ -381,6 +381,8 @@ Grok Bot cloud agents do not run on these hosts. Claude JA / CX / GX sessions we
 | Udon | UDON | unverified | IRON fleet bridge `send_message` `to=udon` |
 
 ## Changelog
+- 2026-12-02: roster: client names, client-derived agent codes and one vendor name replaced with generic labels (Client Support A-D = SUPA-SUPD, Voice Platform Exit = VPX). Labels only; the deployment's real codes stay private.
+- 2026-12-02: tooling. `v1.1/icom_lint.py`: one linter for every send path (secrets first, then the expander grammar, then the quote ban), with tests. Codebook gains the six v1.1 shortcuts the reference deployment runs; the two tombstone lines are quoted so `codebook.yaml` parses as YAML again. Codebook stays 1.16.0 (the reference deployment's 1.16.0 already carries the shortcuts).
 - 2026-12-02: result copy renumbered from Rule 25 to Rule 27, the same number the reference deployment uses, so a rule number means one rule everywhere. Rules 25-26 are reserved. No behaviour, agent-card or `icom=` change.
 - 2026-11-18: remove host network details (IPs, MACs, internal hostnames, deployment paths, service unit names and ports) from the public roster.
 - 2026-11-17: standard. Codebook and card 1.16.0 (`cb=1.16.0` `icom=v2`). Topic classes and aliases added to Rule 14; role words (LEAD, OWNER, ARCH, FROM, TO, LANE) are not codes; LANE is banned in the client slot; SAY is not a verb; public examples use placeholder lead/owner codes LDR and HUM. Status changes from draft proposal to standard. Agent roster of 131 agents added (ICOM code, name, host or IP, MAC, LLM, and how each is reached).
