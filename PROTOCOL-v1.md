@@ -180,7 +180,11 @@ Quiet then action. No second DONE unless the SoR state changes.
 
 Notes: full paths are ~25–35% of a v1 message; a short path alias (e.g. `%w=~/work`) cuts another ~3–5 tokens each. One example (#2) was 3 tokens longer than house style (dense English already) — v1 wins on structure, not every line. Measured with tiktoken encodings cl100k_base and o200k_base.
 
-### Rule 25: result copy to LEAD (optional, relay-side)
+### Rules 25-26: reserved
+
+Reserved for deployment-specific rules in the reference deployment (a digest schedule and a ticket-system verdict record). They are not part of the standard. Do not reuse these numbers.
+
+### Rule 27: result copy to LEAD (optional, relay-side; numbered 25 from 2026-11-16 to 2026-12-02)
 
 Designed against a class of failure: an agent finished, part-finished or got stuck on work, reported it only to the peer that assigned it, and LEAD never heard. Work then sat for days while LEAD assumed it was still in progress.
 
@@ -377,6 +381,7 @@ Grok Bot cloud agents do not run on these hosts. Claude JA / CX / GX sessions we
 | Udon | UDON | unverified | IRON fleet bridge `send_message` `to=udon` |
 
 ## Changelog
+- 2026-12-02: result copy renumbered from Rule 25 to Rule 27, the same number the reference deployment uses, so a rule number means one rule everywhere. Rules 25-26 are reserved. No behaviour, agent-card or `icom=` change.
 - 2026-11-18: remove host network details (IPs, MACs, internal hostnames, deployment paths, service unit names and ports) from the public roster.
 - 2026-11-17: standard. Codebook and card 1.16.0 (`cb=1.16.0` `icom=v2`). Topic classes and aliases added to Rule 14; role words (LEAD, OWNER, ARCH, FROM, TO, LANE) are not codes; LANE is banned in the client slot; SAY is not a verb; public examples use placeholder lead/owner codes LDR and HUM. Status changes from draft proposal to standard. Agent roster of 131 agents added (ICOM code, name, host or IP, MAC, LLM, and how each is reached).
 - 2026-11-16: v2 addendum. New Rule 25 (result copy to LEAD, optional, relay-side). It is the reference deployment's Rule 27, generalized; that deployment's Rules 25-26 stay deployment-specific. No agent-card or `icom=` change: agents behave the same.
