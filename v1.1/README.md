@@ -16,7 +16,9 @@ Engine **1.3.0**. No production codebook ships here. `fixtures/codebook-fixture.
 python3 icom_expand.py --codebook fixtures/codebook-fixture.json "@LEAD>DEV #0a1b2c3d GO ops.deploy"
 # -> @LEAD>ICOM>DEV P2 INT0 #iro-0a1b2c3d GO ops.deploy
 python3 icom_expand.py --codebook fixtures/codebook-fixture.json "@LEAD>DEV #0a1b2c3d \$RERUN-GO cb=9.9.9-fixture"
+python3 icom_lint.py --codebook ../codebook.yaml "@LDR>ICOM>HUM P1 INT0 #iro-0a1b2c3d GO ops.deploy cb=1.16.0"   # OK, or REJECT <reason>; exit 3 on reject
 python3 tests/test_icom_expand.py      # plain asserts, prints TOTAL/PASS/FAIL
+python3 tests/test_icom_lint.py         # linter: secrets, quotes, grammar; public codebook loads
 python3 tests/test_no_echo.py          # rule 18 vectors, prints TOTAL/PASS/FAIL
 python3 scrub_check.py                 # export hygiene, expect hits=0
 ```
